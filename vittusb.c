@@ -47,6 +47,7 @@ ssize_t libusb_get_device_list(libusb_context *ctx, libusb_device ***list) {
         return 1;
     }
 
+    *list = NULL;
     return 0;
 }
 
@@ -54,6 +55,10 @@ ssize_t libusb_get_device_list(libusb_context *ctx, libusb_device ***list) {
 int libusb_open(libusb_device *dev, libusb_device_handle **dev_handle) {
     (void)dev;
 
-    *dev_handle = dev_handle_;
-    return 0;
+    if (dev_handle_ != NULL) {
+        *dev_handle = dev_handle_;
+        return LIBUSB_SUCCESS;
+    }
+
+    return LIBUSB_ERROR_OTHER;
 }
