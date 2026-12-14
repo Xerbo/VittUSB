@@ -30,3 +30,20 @@ Sampling at 2048000 S/s.
 
 ...
 ```
+
+Unmodified [LimeSuite](https://github.com/myriadrf/LimeSuite):
+
+```sh
+~ $ vittusb /dev/bus/usb/001/006 "LimeUtil --make"
+Make device 
+  Device name: LimeSDR-Mini
+  Expansion name: UNSUPPORTED
+  Firmware version: 6
+  Hardware version: 2
+  Protocol version: 1
+  Gateware version: 1
+  Gateware revision: 30
+  Gateware target: LimeSDR-Mini
+  Serial number: ________________
+  Free connection... OK
+```
